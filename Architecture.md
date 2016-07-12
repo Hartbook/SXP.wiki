@@ -51,6 +51,48 @@ The rest module is very generic and easy to use, see [[CommandLine]].
 
 ## The Model
 
+The **model** module contains a subpackage **entity** which describes the data types of the application, together with annotations on each attributes to specify:
+* the expected formats (e.g. @NotNull)
+* whether this must be serialized, via JPA, when placed in the database (e.g. @Lob)
+* how to wrap it in JSON forma, via JsonTool, when the controller needs it  (e.g. @JsonFormat/@JsonDeserialize)
+
+
+    package model.entity;
+
+    import ...
+
+    @XmlRootElement
+    @Entity
+    public class Item {
+
+    	@XmlElement(name="title")
+    	@NotNull
+    	@Size(min = 3, max = 255)
+    	private String title;
+	
+    	@XmlElement(name="createdAt")
+    	@NotNull
+    	@Temporal(TemporalType.TIMESTAMP)
+    	@JsonFormat(shape=JsonFormat.Shape.STRING, pattern="dd-MM-yyyy")
+    	private Date createdAt;
+
+    	@XmlElement(name="pbkey")
+    	@NotNull
+    	@Lob
+    	@JsonSerialize(using=controller.tools.BigIntegerSerializer.class)
+    	@JsonFormat(shape=JsonFormat.Shape.STRING)
+    	private BigInteger pbkey;
+    	
+        ...
+    }
+
+
+
+
+
+
+
+
 ## The Decorator Design Pattern 
 
 ## The Whole
