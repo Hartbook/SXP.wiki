@@ -1,24 +1,24 @@
 
 ## Modules
 
-* client : an html5-based GUI
-* rest : a server, listening to requests and passing them to the controller
-* controller : the main, instantiates everything, processes requests
-* model : the database, the entities, their format, the managers for them
-* crypt : signing, encrypting, hashing
-* network : P2P
-* protocols : for establishing contracts
-* (resilience : for backing up data, possibly over the network)
+* **client** : an html5-based GUI
+* **rest** : a server, listening to requests and passing them to the controller
+* **controller** : the main, instantiates everything, processes requests
+* **model** : the database, the entities, their format, the managers for them
+* **crypt** : signing, encrypting, hashing
+* **network** : P2P
+* **protocols** : for establishing contracts
+* (**resilience** : for backing up data, possibly over the network)
 
 
 ## Respect the modularity
 
 Each module (except for the JS client) is a package containing two subpackages:
-* api : high-level, public access to the package services
-* factory: high-level, public access to the objects
-* impl : a particular implementation of the api
-* base : what is common to all implementations of the api
-* utils : auxiliary classes
+* _**api** : high-level, public access to the package services_
+* _**factory**: high-level, public access to the objects_
+* **impl** : a particular implementation of the api
+* **base** : what is common to all implementations of the api
+* **utils** : auxiliary classes
 
 ### Façade Design Pattern
 
