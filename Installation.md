@@ -1,5 +1,5 @@
 
-# Install Ubuntu 16.04 LTS
+# Install for Ubuntu 16.04 LTS
 
 ## Install git
 
@@ -49,6 +49,6 @@ gradle run
 # Install Windows
 
 
-
+XXXXXXX
   
 
