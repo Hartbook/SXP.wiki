@@ -27,7 +27,7 @@
 
 ## Install GUI
 
-    cd SXP/src/main/javascript/client
+    cd src/main/javascript/client
     electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
 
 ## Install Backend
