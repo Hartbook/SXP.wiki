@@ -4,8 +4,8 @@
 Tests are launched with each gradle build, which may be comprised in a gradle run if the first.  
 However, they can also be launched with 
 
-gradle test  
-firefox build/reports/tests/index.html  
+    gradle test  
+    firefox build/reports/tests/index.html  
 
 
 ## Launching the tests of a module
