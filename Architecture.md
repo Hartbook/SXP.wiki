@@ -13,8 +13,6 @@
 
 ## Respect the modularity
 
-### Façade Design Pattern
-
 Each module (except for the JS client) is a package containing two subpackages:
 * api : high-level, public access to the package services
 * factory: high-level, public access to the objects
@@ -22,7 +20,9 @@ Each module (except for the JS client) is a package containing two subpackages:
 * base : what is common to all implementations of the api
 * utils : auxiliary classes
 
-_The module must only ever be accessed via its api and factory. This is the façade Design Pattern, which must be respected at all times._
+### Façade Design Pattern
+
+_The module services must only ever be accessed via its api and factory. This is the façade Design Pattern, which must be respected at all times._
 
 ### Factory Design Pattern
 
@@ -37,6 +37,9 @@ But module Y implements the class in Y/impl/C, certainly not in Y/api/C.
 Therefore we have a problem, how can X instantiate C whilst never transpassing into Y/impl? The solution is that X must call some create() method provided in Y/factory instead. This create method will be made to return a class C.
 
 > Example: the class crypt/factory/HasherFactory provides createDefault() and create("SHA256")
+
+
+_The module classes must only ever be accessed via factory. The Factory Design Pattern, must be used whenever needed to maintain modularity._
 
 
 ## View-Controller
