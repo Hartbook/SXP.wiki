@@ -11,27 +11,32 @@
 * (resilience : for backing up data, possibly over the network)
 
 
-## The Façade and Factory Design Patterns
+## Respect the modularity
 
-### Façade
+### Façade Design Pattern
 
 Each module (except for the JS client) is a package containing two subpackages:
-* api : high-level access to the package services
-* impl : the classes that implement the api
+* api : high-level, public access to the package services
+* factory: high-level, public access to the objects
+* impl : a particular implementation of the api
+* base : what is common to all implementations of the api
+* utils : auxiliary classes
 
-_The module must only ever be accessed via its api. This is the façade Design Pattern, which must be respected at all times._
+_The module must only ever be accessed via its api and factory. This is the façade Design Pattern, which must be respected at all times._
 
-### Factory
+### Factory Design Pattern
 
 It is often the case that a module X needs to instantiate a class C from a module Y.
 
-Example:
+> Example: the module controller may need a Hasher, whose interface is described crypt/api
 
-But module Y implements the class in Y/impl/C, certainly not in Y/api/C. Therefore we have a problem, how can X instantiate C whilst never transpassing into Y/impl? The solution is that X must call some create() method provided in Y/api instead. This create method will be made to return a class C.
+But module Y implements the class in Y/impl/C, certainly not in Y/api/C. 
 
-Example:
+> Example: the implementation class is crypt/impl/hasch/SHA256Hasher
 
+Therefore we have a problem, how can X instantiate C whilst never transpassing into Y/impl? The solution is that X must call some create() method provided in Y/factory instead. This create method will be made to return a class C.
 
+> Example: the class crypt/factory/HasherFactory provides createDefault() and create("SHA256")
 
 
 ## View-Controller
