@@ -58,18 +58,15 @@ The **model** module contains a subpackage **entity** which describes the data t
 
 
     package model.entity;
-    
     import ...
-    
     @XmlRootElement //convertible to XML or JSON
     @Entity //convertible via JPA
     public class Item {
-
     	@XmlElement(name="title")
     	@NotNull
     	@Size(min = 3, max = 255)
     	private String title;
-	
+    	
     	@XmlElement(name="createdAt")
     	@NotNull
     	@Temporal(TemporalType.TIMESTAMP) //specify database date format
@@ -82,7 +79,6 @@ The **model** module contains a subpackage **entity** which describes the data t
     	@JsonSerialize(using=controller.tools.BigIntegerSerializer.class) //how to serialize
     	@JsonFormat(shape=JsonFormat.Shape.STRING)
     	private BigInteger pbkey;
-    	
         ...
     }
 
