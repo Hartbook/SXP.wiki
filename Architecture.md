@@ -58,9 +58,6 @@ The **model** module contains a subpackage **entity** which describes the data t
 
 
 
-
-
-
 ## The Decorator Design Pattern 
 
 ## The Whole
