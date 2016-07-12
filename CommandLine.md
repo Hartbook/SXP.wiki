@@ -30,7 +30,7 @@ Create src/main/java/controller/CryptCommander.java according to the following c
     public class CryptCommander {	
     	@GET
     	@Path("/{input}") //a way to name the pieces of the query
-    	public String hash(@PathParam("input") String input) { //this argument will be the initialized with the piece of the query
+    	public String hash(@PathParam("input") String input) { //this argument will be initialized with the piece of the query
     		Hasher hasher = HasherFactory.createDefaultHasher();
     		return new String(hasher.getHash(input.getBytes()));
     	}
