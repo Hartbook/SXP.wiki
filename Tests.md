@@ -8,8 +8,13 @@ However, they can also be launched with
     firefox build/reports/tests/index.html  
 
 
-## Launching the tests of a module
+## Launching the tests of one module
 
+For instance, in order to launch the tests of the crypt module only
+
+    gradle test --tests crypt*
+
+  
 ## Conventions for test files
 
 Tests files locations follow the gradle convention: e.g. src/test/java/crypt/impl contains the tests for the implementation files of the crypt module.
