@@ -43,7 +43,9 @@ In your main, you must launch a REST server via
 
 ## Use your new command via a browser
 
-URL: localhost:8080/command/hash/helloworld
+Type as URL:
+
+    localhost:8080/command/hash/helloworld
 
 
 
