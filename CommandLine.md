@@ -5,15 +5,16 @@ But these commands may not be accessible via the current javascript GUI. And it 
   
 There is a faster way: you can quickly set up things so that the method may be called directly, manually, at run-time, with whatever arguments. This is what we call command-line.
 
-Actually, you will type your method calls in the browser, as a query. The rest module will map the query to your ModuleController, which in turn will make the appropriate instantiations and the call to the method to be invoked, to give you back a String.
+Actually, you will type your method calls in the browser, as a query. The rest module will map the query to your ModuleCommander, which in turn will make the appropriate instantiations and the call to the method to be invoked, to give you back a String.
 
 In what follows, we show, as an example, how to set up a direct access to the hasch function of the crypt module. 
 
-## Creating a ModuleController in the controller module
+## Creating a CryptCommander
 
-Create src/main/java/crypt/ModuleCommander.java according to the following conventions: 
+If you are using the whole SXP application, put the following CryptCommander in the controller module and that is it.
 
-    package crypt;
+
+    package controller;
 
     import javax.ws.rs.GET;  //REST-related dependencies
     import javax.ws.rs.Path;
@@ -37,9 +38,18 @@ Create src/main/java/crypt/ModuleCommander.java according to the following conve
     }
 
 
-In your main, you must launch a REST server via
+Otherwise, if you are really working on a single module, independently of SXP, place it in src/main/java/crypt/CryptCommander.java. Then the first line must be package crypt. 
 
-    RestServerApi.createAndStartRestServer("jetty", 8080,"crypt");
+In your main, possibly within CryptCommander.java itself, you must launch a REST server via
+ 
+    public static void main(String args[]) {
+        RestServerApi.createAndStartRestServer("jetty", 8080,"crypt");
+    }
+
+In the build.gradle, make sure you have updated to you new main
+
+   mainClassName="crypt.CryptCommander.java"
+
 
 ## Use your new command via a browser
 
