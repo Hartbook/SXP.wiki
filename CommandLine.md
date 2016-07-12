@@ -1,17 +1,17 @@
 ## What is this?
 
-You may want to test your module at runt-time, by trowing commands at it and see what they return.  
-But these commands may not be accessible via the current javascript GUI. And it may be useless, and lengthy, to to develop a GUI for that.
+You may want to test your module at run-time, by throwing commands at it and see what they return.  
+But these commands may not be accessible via the current javascript GUI. And it may be useless, and lengthy, to develop a GUI for that.
   
 There is a faster way: you can quickly set up things so that the method may be called directly, manually, at run-time, with whatever arguments. This is what we call command-line.
 
 Actually, you will type your method calls in the browser, as a query. The rest module will map the query to your ModuleCommander, which in turn will make the appropriate instantiations and the call to the method to be invoked, to give you back a String.
 
-_In what follows, we show, as an example, how to set up a direct access to the hasch function of the crypt module._ 
+_In what follows, we show, as an example, how to set up a direct access to the hash function of the crypt module._ 
 
 ## Creating a CryptCommander
 
-If you are using the whole SXP application, put the following CryptCommander in the controller module and that is it.
+If you are using the whole SXP application, put the following CryptCommander in the controller module and that's it.
 
 
     package controller;
