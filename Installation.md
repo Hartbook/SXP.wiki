@@ -1,3 +1,6 @@
+
+# Install Ubuntu 16.04 LTS
+
 ## Install git
 
 sudo apt-get install git  
@@ -42,6 +45,8 @@ cd src/main/javascript/client/SXP-linux-x64
 
 gradle run
 
+
+# Install Windows
 
 
 
