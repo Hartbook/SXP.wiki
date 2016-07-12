@@ -3,48 +3,46 @@
 
 ## Install git
 
-sudo apt-get install git  
-mkdir git  
-git config --global user.name “alice”  
-git config --global user.email alice@mail.com  
-git config --global core.editor gedit  
-git config --global merge.tool kdiff3  
-git config --global credential.helper cache  
-git config --global push.default simple  
-git config --list  
+    sudo apt-get install git  
+    mkdir git  
+    git config --global user.name “alice”  
+    git config --global user.email alice@mail.com  
+    git config --global core.editor gedit  
+    git config --global merge.tool kdiff3  
+    git config --global credential.helper cache  
+    git config --global push.default simple  
+    git config --list  
 
 ## Clone SXP
 
-git clone https://github.com/pja35/SXP.git  
+    git clone https://github.com/pja35/SXP.git  
 
-## Install developper tools
+## Install compiler tools
 
-sudo apt-get install default-jdk  
-sudo apt-get install nodejs-legacy  
-sudo apt-get install nodejs-npm  
-sudo apt-get install gradle  
-sudo npm install electron-packager -g
+    sudo apt-get install default-jdk  
+    sudo apt-get install nodejs-legacy  
+    sudo apt-get install nodejs-npm  
+    sudo apt-get install gradle  
+    sudo npm install electron-packager -g
 
 ## Install GUI
 
-cd SXP/src/main/javascript/client
-electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
+    cd SXP/src/main/javascript/client
+    electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
 
 ## Install Backend
 
-cd ~/git/SXP  
-gradle build
-
+    cd ~/git/SXP  
+    gradle build
 
 ## Launch GUI
 
-cd src/main/javascript/client/SXP-linux-x64  
-./SXP
+    cd src/main/javascript/client/SXP-linux-x64  
+    ./SXP
 
 ## Launch Backend
 
-gradle run
-
+    gradle run
 
 # Install Windows
 
