@@ -23,4 +23,3 @@ Sign-in.
 Create a wifi hotspot with some smartphone for instance; so that you are sure to be on the same local network.  
 Create items.  
 Search for them.  
-java.io.IOException: This chunked output has been closed.
