@@ -10,9 +10,12 @@ Sign-in.
 ## Single-user usage
 
 Create items.  
+List them.  
+Look at their details.  
 Edit them.   
 Search for them.  
 Visit your account.   
-Logout.   
+Logout.
+Sign-in.    
 
 ## Multi-user usage
