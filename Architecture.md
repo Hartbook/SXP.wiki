@@ -57,7 +57,6 @@ The **model** module contains a subpackage **entity** which describes the data t
 * how to wrap it in JSON forma, via JsonTool, when the controller needs it  (e.g. @JsonFormat/@JsonDeserialize)
 
 
-
 ## The Decorator Design Pattern 
 
 ## The Whole
