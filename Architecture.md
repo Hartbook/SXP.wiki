@@ -13,6 +13,15 @@
 
 ## The Facade and Factory Design Patterns
 
+### Facade
+
+Each module (except for the JS client) is a package containing two subpackages:
+* api : high-level access to the package services
+* impl : the classes that implement the api
+
+_The module must only ever be accessed via its api. This is the façade Design Pattern, which must be respected at all times. _
+
+
 
 ## View-Controller
 
