@@ -13,7 +13,7 @@
 
 ## Respect the modularity
 
-Each module (except for the JS client) is a package containing two subpackages:
+Each module (except for the JS client) is a package containing several subpackages:
 * _**api** : high-level, public access to the package services_
 * _**factory**: high-level, public access to the objects_
 * **impl** : a particular implementation of the api
