@@ -5,6 +5,10 @@ By default, have same the port for client and server.
 
 ## Small bugs
 
+###Linux
+no animations
+sidemenu button doesn't work
+
 ### Single user
 
 Make object.
@@ -12,6 +16,7 @@ Search with first letters.
 Type search twice.  
 Hangs.
 Probably a confusion with search identifiers.
+Republish data on boot/reboot
 
 ### Multi user
 
