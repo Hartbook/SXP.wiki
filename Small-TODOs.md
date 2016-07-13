@@ -3,6 +3,12 @@
 
 By default, have same the port for client and server.
 
+refresh
+
+Déplacer managers dans controller sauf la base
+
+end() renvoit la liste des objets modifiés
+
 ## Small bugs
 
 ###Linux
