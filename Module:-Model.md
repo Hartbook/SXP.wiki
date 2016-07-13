@@ -16,8 +16,16 @@ See also [[Architecture]].
 The subpackage **persistence** provides the basic manager that deals with saving/modifying/searching for objects in the database. This basic manager is synchronous: modifying the database takes immediate effect, searching the database leads to immediate results. However, you have to take into account two things:
 * in order to modify a database, you need to take the lock upon it, so that no one else enters, and then release it when you are finished;
 * often you have a java object living in the RAM, which is also saved in the database. Instead of modify the database every time whenever you modify the java object in the RAM, it would be nice if this could happen automatically.  
-These two considerations lead to the idea there are java objects in the RAM that are being `watched'. If you want to modify them, you should take the lock on the database, modify the objects in the RAM (which will automatically produce the same change in the database), and release the lock.
 
+These two considerations lead to the idea there are java objects in the RAM that are being 'watched'. If you want to modify them, you should take the lock on the database, modify the objects in the RAM (which will automatically produce the same change in the database), and release the lock.
+
+Thus, here is the interface of a SyncManager:
+* _begin():_ take the lock upon the database
+* _persist(e):_ add an entity _e_ to the watch list and attempt to save it from the RAM to the database. This should be done between _begin()_ and _end()_.
+* _e=find...(...):_ search for an entity in the database, load it in the RAM, add it to the watch list. This should be done between _begin()_ and _end()_.
+* _end():_ release the lock and return the list of entities that have been successfully changed (no rollback) in the database. 
+* _watchlist():_ return the list of entities that are being watched. 
+* _refresh():_ for periodic maintenance.
 
 
 ## **entity**
