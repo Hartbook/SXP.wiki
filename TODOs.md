@@ -4,34 +4,20 @@
 
 # Urgent
 
-## Small improvements
+* By default, have same the port for client and server (F).
 
-By default, have same the port for client and server.
+* _refresh()_ method for manager. To republish advertisements for instance. (F).
 
-refresh
+* Déplacer managers dans controller sauf la base (F).
 
-Déplacer managers dans controller sauf la base
+* _end()_ renvoit la liste des objets modifiés (F).
 
-end() renvoit la liste des objets modifiés
-
-## Small bugs
-
-###Linux
-- no animations
-- sidemenu button doesn't work
-
-### Single user
-
-Make object.
-Search with first letters. 
-Type search twice.  
-Hangs.
-Probably a confusion with search identifiers.
-Republish data on boot/reboot
-
-### Multi user
-- Recherche réseau, serveur reçoit objet mais bug
-- java.io.IOException: This chunked output has been closed.
+* Multi-machine
 
 
 # Long terme
+
+* Linux client no animations and sidemenu button doesn't work (B)
+
+* Latency between two successive searches, since we are still waiting for results from the first (F).
+
