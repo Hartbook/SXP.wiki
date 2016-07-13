@@ -83,3 +83,17 @@
 * make a mini-controller for signing
 
 * plug it to have it run using **network** multi-server single-machine
+
+## Implement Messaging
+
+* In **model/entity/** create Message.
+
+* Create message managers
+
+* Controller methods for searching/sending them
+
+* Client GUI for that.
+
+* Resiliency
+
+* Security
