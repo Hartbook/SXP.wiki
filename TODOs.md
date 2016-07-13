@@ -66,4 +66,8 @@
 
 * Déploiement totalement intégré pour tous les OS
 
+## Secured REST
 
+* https between client and **rest**
+
+* authentification of the client with the server, possibly using certification authority "let's encrypt"
