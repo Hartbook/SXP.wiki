@@ -9,7 +9,14 @@ The **model** module describes all the data types, the different formats that th
 
 # More
 
-## SyncManager
+## **persistence**
+
+See also [[Architecture]]. 
+
+The subpackage **persistence** provides the basic manager that deals with saving/modifying/searching for objects in the database. This basic manager is synchronous: modifying the database takes immediate effect, searching the database leads to immediate results. However, you have to take into account two things:
+* in order to modify a database, you need to take the lock upon it, so that no one else enters, and then release it when you are finished;
+* often you have a java object living in the RAM, which is also saved in the database. Instead of modify the database every time whenever you modify the java object in the RAM, it would be nice if this could happen automatically.  
+These two considerations lead to the idea there are java objects in the RAM that are being `watched'. If you want to modify them, you should take the lock on the database, modify the objects in the RAM (which will automatically produce the same change in the database), and release the lock.
 
 
 
