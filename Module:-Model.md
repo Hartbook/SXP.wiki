@@ -14,6 +14,7 @@ The subpackage **entity** which describes the data types of the application, tog
 * whether this must be serialized, via JPA, when placed in the database (e.g. @Lob)
 * how to wrap it in JSON forma, via JsonTool, when the controller needs it  (e.g. @JsonFormat/@JsonDeserialize)
 
+Here is an example illustrating this
 
     package model.entity;
     import ...
