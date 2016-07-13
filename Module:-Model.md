@@ -11,7 +11,7 @@ The **model** module describes all the data types, the different formats that th
 
 ## **persistence**
 
-See also [[Architecture]]. 
+See also [[Architecture]], [[Module:-Controller]]. 
 
 The subpackage **persistence** provides the basic manager that deals with saving/modifying/searching for objects in the database. This basic manager is synchronous: modifying the database takes immediate effect, searching the database leads to immediate results. However, you have to take into account two things:
 * in order to modify a database, you need to take the lock upon it, so that no one else enters, and then release it when you are finished;
