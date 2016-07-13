@@ -8,7 +8,7 @@
 * **crypt** : signing, encrypting, hashing
 * **network** : P2P
 * **protocols** : for establishing contracts
-* **resilience** : for backing up data, possibly over the network)
+* **resilience** : for backing up data, possibly over the network
 
 
 ## Respect the modularity
