@@ -46,7 +46,7 @@ _The module classes must only ever be accessed via factory. The Factory Design P
 
 ![](https://docs.google.com/drawings/d/1t7bdT2wAvOTiGoN1WVL0edrPOn16B7vSMnaARapf_1o/pub?w=958&h=196)
 
-The **client** is an HTML5 GUI.
+The **client** is an html5-based GUI.
 The **rest** module is very generic and easy to use, see [[CommandLine]].
 It passes on the requests to the **controller**. 
 
