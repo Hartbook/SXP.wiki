@@ -52,6 +52,8 @@
 
 * Switch everything to TomP2P
 
+* Look for P2P solutions on Android
+
 * Tests unitaires
 
 ## Client
