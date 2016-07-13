@@ -6,8 +6,8 @@ By default, have same the port for client and server.
 ## Small bugs
 
 ###Linux
-no animations
-sidemenu button doesn't work
+- no animations
+- sidemenu button doesn't work
 
 ### Single user
 
@@ -19,5 +19,5 @@ Probably a confusion with search identifiers.
 Republish data on boot/reboot
 
 ### Multi user
-
-java.io.IOException: This chunked output has been closed.
+- Recherche réseau, serveur reçoit objet mais bug
+- java.io.IOException: This chunked output has been closed.
