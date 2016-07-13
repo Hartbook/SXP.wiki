@@ -54,4 +54,14 @@
 
 * Tests unitaires
 
+## Client
+
+* Feedback
+
+* Load bar
+
+* Linux compatibility
+
+* Déploiement totalement intégré pour tous les OS
+
 
