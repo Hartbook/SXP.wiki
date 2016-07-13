@@ -4,20 +4,29 @@
 
 # Urgent
 
-* By default, have same the port for client and server (F).
+* Move managers into controller except basic manager (F).
 
-* _refresh()_ method for manager. To republish advertisements for instance. (F).
+* Refactor controller names according to Wiki (F).
 
-* Déplacer managers dans controller sauf la base (F).
+* Strictly enforce Façade (F).
 
 * _end()_ renvoit la liste des objets modifiés (F).
 
-* Multi-machine
+* _refresh()_ method for manager. To republish advertisements for instance. (F).
 
+* Move crypto stuff from Controller to ControllerManagerDecorator (F).
+
+* By default, have same the port for client and server (F).
+
+* Get multi-machine working on local network (B). 
 
 # Long terme
+
+* Error feedback on client (F).
 
 * Linux client no animations and sidemenu button doesn't work (B)
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
+
+* Messaging (F).
 
