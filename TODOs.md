@@ -1,3 +1,7 @@
+(B): Bugs  
+(F): Functionnalities
+
+
 # Urgent
 
 ## Small improvements
