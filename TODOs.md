@@ -20,6 +20,8 @@
 
 * Move resiliency stuff from Controller to ResilienceManagerDecorator (F).
 
+* Move sigmatest.java into test/java/protocols/impl/sigma (B).
+
 * Implement Delete objects (F).
 
 * By default, have same the port for client and server (F).
@@ -71,3 +73,13 @@
 * https between client and **rest**
 
 * authentification of the client with the server, possibly using certification authority "let's encrypt"
+
+## Protocols
+
+* this contains a two-party contract signing protocol
+
+* generalize to multi-party
+
+* make a mini-controller for signing
+
+* plug it to have it run using **network** multi-server single-machine
