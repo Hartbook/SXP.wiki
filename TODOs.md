@@ -4,6 +4,8 @@
 
 # Urgent
 
+* Complete Wiki per module (F).
+
 * Move managers into controller except basic manager (F).
 
 * Refactor controller names according to Wiki (F).
@@ -32,9 +34,13 @@
 
 * Error feedback on client (F).
 
+* Better authentification Client/REST (F).
+
 * Linux client no animations and sidemenu button doesn't work (B).
 
 * Finalize client (F).
+
+* Validate data systematically (F).
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
 
