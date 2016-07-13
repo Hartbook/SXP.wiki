@@ -48,8 +48,10 @@
 
 ## Network
 
-* uPNP
+* uPNP, JXTA en dehors du réseau
 
 * Switch everything to TomP2P
+
+* Tests unitaires
 
 
