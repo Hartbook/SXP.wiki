@@ -8,7 +8,7 @@
 * **crypt** : signing, encrypting, hashing
 * **network** : P2P
 * **protocols** : for establishing contracts
-* (**resilience** : for backing up data, possibly over the network)
+* **resilience** : for backing up data, possibly over the network)
 
 
 ## Respect the modularity
@@ -54,7 +54,7 @@ It passes on the requests to the **controller**.
 
 ![](https://docs.google.com/drawings/d/1aG7-GEinTndgrMdW29MwbyoXAZ81pTgpU_Nllx-tQws/pub?w=935&h=447)
 
-The **controller** has the main, which instantiates everything, and processes/dispatches requests. In the simplest form it would just pass them on to the **model**. But here the managers allow for further processing which may have to do with the **network** (P2P), the **resilience** of the data. Moreover it needs to deal with encryption (**crypt**) and contract signing (**protocols**).
+The **controller** has the main, which instantiates everything, and processes/dispatches requests. In the simplest form it would just pass them on to the **model**. But here the **controller/managers** allow for further processing which may have to do with **crypt** (encryption/signing), **network** (P2P), **resilience** of the data. Contract signing, done by **protocols**, is still experimental.
 
 
 ## The Decorator Design Pattern 
