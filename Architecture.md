@@ -47,21 +47,15 @@ _The module classes must only ever be accessed via factory. The Factory Design P
 ![](https://docs.google.com/drawings/d/1t7bdT2wAvOTiGoN1WVL0edrPOn16B7vSMnaARapf_1o/pub?w=958&h=196)
 
 The GUI is a Javascript client done with AngularJS and Bootstrap.
-The rest module is very generic and easy to use, see [[CommandLine]].
+The **rest** module is very generic and easy to use, see [[CommandLine]].
+It passes on the requests to the **controller**. 
 
 ## The Core
 
-
 ![](https://docs.google.com/drawings/d/1aG7-GEinTndgrMdW29MwbyoXAZ81pTgpU_Nllx-tQws/pub?w=935&h=447)
 
+The **controller** has the main, which instantiates everything, and processes/dispatches requests. In the simplest form it would just pass them on to the **model**. But here the managers allow for further processing which may have to do with the **network** (P2P), the **resilience** of the data. Moreover it needs to deal with encryption (**crypt**) and contract signing (**protocols**).
 
-## The Model
-
-The **model** module contains a subpackage **entity** which describes the data types of the application, together with annotations which specify
-* the expected formats
-* whether this must be serialized, via JPA, when placed in the database 
-* how to wrap it in JSON forma, via JsonTool, when communicated by the controller
 
 ## The Decorator Design Pattern 
 
-## The Whole
