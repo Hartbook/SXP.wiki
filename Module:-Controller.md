@@ -36,3 +36,14 @@ Thus, here is the interface of a Manager:
 * _end():_ release the lock and return the list of entities concerned by the changes. 
 * _watchlist():_ return the list of entities that are being watched. 
 * _refresh():_ for periodic maintenance.
+
+
+    em.find...(AsyncManagerListener l); //retrieve stuff
+    
+    Class Listener {
+       notify(User u){ //called once the user is retrieved
+       em.begin()
+       u.setNick("toto")
+       em.end()
+    }
+
