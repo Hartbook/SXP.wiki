@@ -17,8 +17,8 @@ Each module (except for the JS client) is a package containing several subpackag
 * _**api** : high-level, public access to the package services_
 * _**factory**: high-level, public access to the objects_
 * **impl** : a particular implementation of the api
-* **base** : what is common to all implementations of the api
-* **utils** : auxiliary classes
+* **[base]** : what is common to all implementations of the api
+* **[utils]** : auxiliary classes
 
 ### Façade Design Pattern
 
