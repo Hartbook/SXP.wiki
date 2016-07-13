@@ -34,6 +34,8 @@
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
 
+* Improve, test resilience (F).
+
 * Messaging (F).
 
 * Protocols (F).
