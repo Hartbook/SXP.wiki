@@ -8,7 +8,7 @@ Currently this is implemented using JXTA.
 It serves to 
 * advertize the existence of some objects, whose full content is backed up by one or several peers.  
 * It serves to search amongst these advertizements, and ask for the corresponding objects from the peers that back it up.  
-* Demand modification of an object from a peer; perform such modification yourself.
+* Demand modification of an object from a peer; perform such modifications yourself.
 
 ## api
 
