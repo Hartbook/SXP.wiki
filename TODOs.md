@@ -12,7 +12,7 @@
 
 * _end()_ renvoit la liste des objets modifiés (F).
 
-* _refresh()_ method for manager. To republish advertisements for instance. (F).
+* _watchlist()_/_refresh()_ method for managers. To republish advertisements for instance. (F).
 
 * Move crypto stuff from Controller to ControllerManagerDecorator (F).
 
