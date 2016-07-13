@@ -18,6 +18,8 @@
 
 * Move resiliency stuff from Controller to ResilienceManagerDecorator (F).
 
+* Implement Delete objects (F).
+
 * By default, have same the port for client and server (F).
 
 * Get multi-machine working on local network (B). 
@@ -26,9 +28,13 @@
 
 * Error feedback on client (F).
 
-* Linux client no animations and sidemenu button doesn't work (B)
+* Linux client no animations and sidemenu button doesn't work (B).
+
+* Finalize client (F).
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
 
 * Messaging (F).
+
+* Protocols (F).
 
