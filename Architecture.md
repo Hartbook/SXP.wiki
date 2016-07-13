@@ -49,6 +49,12 @@ _The module classes must only ever be accessed via factory. The Factory Design P
 The GUI is a Javascript client done with AngularJS and Bootstrap.
 The rest module is very generic and easy to use, see [[CommandLine]].
 
+## The Core
+
+
+![](https://docs.google.com/drawings/d/1aG7-GEinTndgrMdW29MwbyoXAZ81pTgpU_Nllx-tQws/pub?w=935&h=447)
+
+
 ## The Model
 
 The **model** module contains a subpackage **entity** which describes the data types of the application, together with annotations which specify
