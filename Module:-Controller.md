@@ -37,6 +37,7 @@ Thus, here is the interface of a Manager:
 * _watchlist():_ return the list of entities that are being watched. 
 * _refresh():_ for periodic maintenance.
 
+Here is basic use case
 
     em.find...(ManagerListener l); //retrieve stuff
     Class Listener {
@@ -45,4 +46,3 @@ Thus, here is the interface of a Manager:
         u.setNick("toto")
         em.end()
     }
-
