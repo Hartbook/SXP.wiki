@@ -50,6 +50,6 @@
 
 * uPNP
 
-* Tout passer sur TomP2P
+* Switch everything to TomP2P
 
 
