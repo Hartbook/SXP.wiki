@@ -43,3 +43,13 @@
 * Protocols (F).
 
 * More Tests, aim at 80% (F).
+
+# Student Projects
+
+## Network
+
+* uPNP
+
+* Tout passer sur TomP2P
+
+
