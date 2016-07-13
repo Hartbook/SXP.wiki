@@ -10,6 +10,8 @@ It serves to
 * It serves to search amongst these advertizements, and ask for the corresponding objects from the peers that back it up.  
 * Demand modification of an object from a peer; perform such modifications yourself.
 
+The **network** module is used by **controller/manager/**NetworkManagerDecorator in order to enforce all communication mechanisms.
+
 ## api
 
 ## factory
