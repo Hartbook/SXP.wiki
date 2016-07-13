@@ -32,18 +32,17 @@ These two considerations lead to the idea there are java objects in the RAM that
 Thus, here is the interface of a Manager:
 * _begin():_ take the lock
 * _persist(e):_ add an entity _e_ to the watch list and save it. This should be done between _begin()_ and _end()_.
-* _e=find...(...):_ search for an entity, load it in the RAM, add it to the watch list. This should be done between _begin()_ and _end()_.
+* _e=find...(..., l):_ search for an entity. If successful, Listener will be notified and object added to watchlist. This should be done between _begin()_ and _end()_.
 * _end():_ release the lock and return the list of entities concerned by the changes. 
 * _watchlist():_ return the list of entities that are being watched. 
 * _refresh():_ for periodic maintenance.
 
 
-    em.find...(AsyncManagerListener l); //retrieve stuff
-    
+    em.find...(ManagerListener l); //retrieve stuff
     Class Listener {
-       notify(User u){ //called once the user is retrieved
-       em.begin()
-       u.setNick("toto")
-       em.end()
+        notify(User u){ //called once the user is retrieved
+        em.begin()
+        u.setNick("toto")
+        em.end()
     }
 
