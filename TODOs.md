@@ -16,6 +16,8 @@
 
 * Move crypto stuff from Controller to ControllerManagerDecorator (F).
 
+* Move resiliency stuff from Controller to ResilienceManagerDecorator (F).
+
 * By default, have same the port for client and server (F).
 
 * Get multi-machine working on local network (B). 
