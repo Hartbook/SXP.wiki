@@ -27,6 +27,7 @@ Thus, here is the interface of a SyncManager:
 * _watchlist():_ return the list of entities that are being watched. 
 * _refresh():_ for periodic maintenance.
 
+This basic manager is then wrapped up to become asynchronous and satisfy the _ManagerInterface_ described in [[Module:-Controller]].
 
 ## **entity**
 
