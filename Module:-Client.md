@@ -21,4 +21,7 @@ AngularJS makes it easy to have an HTML view which is made dynamical according t
 
 A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_angularjs).
 
+### Electron
+
+The GUI is HTML-based. Often this is not so easy to run, either because of browser security policies or having to run a local server etc. Electron is a way to easily deploy an HTML-based front-end as a standalone application. A synthetic introduction is [here](http://electron.atom.io/docs/tutorial/quick-start/).
 
