@@ -3,7 +3,7 @@
 ## Role
 
 The client is an HTML-based GUI.  
-It is written in Javascript/CSS using Bootstrap and AngularJS, and packaged with electron.
+It is written in Javascript/CSS using Bootstrap and AngularJS, and packaged as an electron app.
 
 
 ## Technologies used
@@ -23,5 +23,5 @@ A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_a
 
 ### Electron
 
-The GUI is HTML-based. Often this is not so easy to run, either because of browser security policies or having to run a local server etc. Electron is a way to easily deploy an HTML-based front-end as a standalone application. A synthetic introduction is [here](http://electron.atom.io/docs/tutorial/quick-start/).
+The GUI is HTML-based. Often this is not so easy to run, either because of browser security policies or having to run a local server etc. Electron is a way to make your HTML-based front-end into standalone application, with Chromium built into it. A synthetic introduction is [here](http://electron.atom.io/docs/tutorial/quick-start/). [Electron-packager](https://www.npmjs.com/package/electron-packager) makes the result into a single executable file for you platform.  
 
