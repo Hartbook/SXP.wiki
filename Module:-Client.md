@@ -16,8 +16,9 @@ See for instance [this](http://www.w3schools.com/bootstrap/bootstrap_tabs_pills.
 ### AngularJS
 
 AngularJS makes it easy to have an HTML view which is made dynamical according to a JS Model and Controller. In particular, it lets you easily
-* bind contents from the View, with variable of the Model, i.e. changing one changes the other
-* change part of the view according to states of the Controller. 
+* Bind contents from the View, with variable of the Model, i.e. changing one changes the other
+* Change part of the view according to states of the Controller. 
+
 A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_angularjs).
 
 
