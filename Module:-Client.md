@@ -3,7 +3,7 @@
 ## Role
 
 The client is an HTML-based GUI.  
-It is written in Javascript/CSS using Bootstrap and AngularJS.
+It is written in Javascript/CSS using Bootstrap and AngularJS, and packaged with electron.
 
 
 ## Technologies used
