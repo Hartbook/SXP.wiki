@@ -32,12 +32,22 @@ With declarations like
     ...
     <div ui-view></div>
 
-the tag ui-view is understood a the view of an MVC framework. The app.js file specifies the model; that is the variables declared within:
+the tag ui-view is the placeholder for the View. The app.js file specifies the Model; that is the variables declared within:
 
     module.controller('appController', function($rootScope) {
     ...
 
-Then, different
+Then, different js modules may contain different pieces of the Controller and Views. This works as a state machine, to each state we associate an appearance (View, html code), a controller function (Controller, js code), and an http route to enter that state via url.
+
+    module.config(function($stateProvider, $urlRouterProvider) {
+            //This declares the state 'home' together with its route, appeareance, and controller function
+            $stateProvider
+                .state('home', {
+                    url: '/', //route
+                    templateUrl: 'home.html', //appeareance
+                    controller: ...
+
+
 
    
 
