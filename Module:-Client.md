@@ -22,16 +22,22 @@ AngularJS makes it easy to have an HTML view which is made dynamical according t
 * Bind contents from the View, with variable of the Model, i.e. changing one changes the other
 * Change part of the view according to states of the Controller. 
 
-A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_angularjs).
+A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_angularjs). Here are some AngularJS things that are helpful to know for a quick start:
 
-Here are some things that are helpful to know about Angular JS in order to understand the client.
-
-Declarations like
+With declarations like
 
     <html ng-app="app">
-    <head ng-controller="appController as app">
     ...
     <body ng-controller="appController as app">
+    ...
+    <div ui-view></div>
 
-make sure that the app has a controller
+the tag ui-view is understood a the view of an MVC framework. The app.js file specifies the model; that is the variables declared within:
+
+    module.controller('appController', function($rootScope) {
+    ...
+
+Then, different
+
+   
 
