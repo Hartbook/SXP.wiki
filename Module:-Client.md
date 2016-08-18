@@ -24,8 +24,14 @@ AngularJS makes it easy to have an HTML view which is made dynamical according t
 
 A synthetic introduction is [here](https://www.synbioz.com/blog/introduction_a_angularjs).
 
-Here are some things to know to undestand the client: 
+Here are some things that are helpful to know about Angular JS in order to understand the client.
 
-XXXXX
+Declarations like
 
+    <html ng-app="app">
+    <head ng-controller="appController as app">
+    ...
+    <body ng-controller="appController as app">
+
+make sure that the app has a controller
 
