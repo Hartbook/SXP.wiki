@@ -67,3 +67,16 @@ By simply declaring such a resource:
 
 See [here](https://docs.angularjs.org/api/ngResource/service/$resource).
 
+
+## Advice
+
+Read `index.html` and `app.js` first. Follow from there.
+
+## Folders
+
+* `client : main html pieces, electron configuration files
+* `client/partials : small html pieces
+* `client/modules`: our js code
+* `client/modules/services`: our libraries
+* `client/js`: standard libraries
+* `client/css`, `client/fonts`.
