@@ -35,19 +35,20 @@ With declarations like
 the tag ui-view is the placeholder for the View. The app.js file specifies the Model; that is the variables declared within:
 
     module.controller('appController', function($rootScope) {
-    ...
+     this.title = "SXP network";
+     ...
+
 
 Then, different js modules may contain different pieces of the Controller and Views. This works as a state machine, to each state we associate an appearance (View, html code), a controller function (Controller, js code), and an http route to enter that state via url.
 
     module.config(function($stateProvider, $urlRouterProvider) {
-            //This declares the state 'home' together with its route, appeareance, and controller function
             $stateProvider
                 .state('home', {
                     url: '/', //route
                     templateUrl: 'home.html', //appeareance
-                    controller: ...
+                    controller: ...//controller function
 
-
+The variables of the model can be accessed with $scope.app.title within js code, and with {{app.title}} within html code. The state of the model can be changed with $state.go('home') within js code, with <a href ui-sref='home'>...<\a> within html code, or by accessing the corresponding route url. 
 
    
 
