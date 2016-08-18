@@ -48,7 +48,7 @@ Then, different js modules may contain different pieces of the Controller and Vi
                     templateUrl: 'home.html', //appeareance
                     controller: ...//controller function
 
-The variables of the model can be accessed with $scope.app.title within js code, and with {{app.title}} within html code. The state of the model can be changed with $state.go('home') within js code, with <a href ui-sref='home'>...<\a> within html code, or by accessing the corresponding route url. 
+The variables of the model can be accessed with `$scope.app.title` within js code, and with ̀ {{app.title}}` within html code. The state of the model can be changed with `$state.go('home')` within js code, with `<a href ui-sref='home'>...<\a>` within html code, or by accessing the corresponding route url. 
 
    
 
