@@ -12,12 +12,12 @@ To understand the code:
 * read this wiki page first.
 * read `index.html` and `app.js`, follow from there.
 
-An alternative to run and debug the GUI, using chrome dev tools, is:
+An alternative to electron to run the GUI, is to directly use chrome and its DevTools:
 
     google-chrome --disable-web-security --user-data-dir index.html
     Crtl-Shift-I
 
-It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to atom.io or eclipse. 
+You get much more debugging information. It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to keeping an open atom.io or eclipse pane. 
 
 ## Folders
 
