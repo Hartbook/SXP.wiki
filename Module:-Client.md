@@ -5,6 +5,28 @@
 The client is an HTML-based GUI.  
 It is written in Javascript/CSS using AngularJS and Bootstrap, and packaged as an electron app.
 
+## Advice
+
+To understand the code: 
+* read non-nodule specific SXP wiki pages.
+* read this wiki page first.
+* read `index.html` and `app.js`, follow from there.
+
+An alternative to run and debug the GUI, using chrome dev tools, is:
+    sudo google-chrome --disable-web-security --user-data-dir index.html
+    Crtl-Shift-I
+
+It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to atom.io or eclipse. 
+
+## Folders
+
+* `client` : main html pieces, electron configuration files
+* `client/partials` : small html pieces
+* `client/modules`: our js code
+* `client/modules/services`: our libraries
+* `client/js`: standard libraries
+* `client/css`, `client/fonts`.
+
 ## Technologies used
 
 ### Electron
@@ -68,15 +90,3 @@ By simply declaring such a resource:
 See [here](https://docs.angularjs.org/api/ngResource/service/$resource).
 
 
-## Advice
-
-Read `index.html` and `app.js` first. Follow from there.
-
-## Folders
-
-* `client` : main html pieces, electron configuration files
-* `client/partials` : small html pieces
-* `client/modules`: our js code
-* `client/modules/services`: our libraries
-* `client/js`: standard libraries
-* `client/css`, `client/fonts`.
