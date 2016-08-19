@@ -13,7 +13,8 @@ To understand the code:
 * read `index.html` and `app.js`, follow from there.
 
 An alternative to run and debug the GUI, using chrome dev tools, is:
-    sudo google-chrome --disable-web-security --user-data-dir index.html
+
+    google-chrome --disable-web-security --user-data-dir index.html
     Crtl-Shift-I
 
 It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to atom.io or eclipse. 
