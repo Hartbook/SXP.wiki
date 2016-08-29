@@ -44,6 +44,19 @@
 
     gradle run
 
+
+# Install for MacOS
+
+Use macport instead of apt-get. Slight modifications:
+
+    sudo port install nodejs6
+    ...
+    sudo port install npm3
+    ...
+    electron-packager . SXP --platform=darwin --arch=x64 --version=1.2.3
+    ...
+    cd src/main/javascript/client/SXP-darwin-x64 
+
 # Install Windows
 
 
