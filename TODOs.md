@@ -24,21 +24,21 @@
 
 * Move sigmatest.java into test/java/protocols/impl/sigma (B).
 
-* Implement Delete objects (F).
-
 * By default, have same the port for client and server (F).
 
 * Get multi-machine working on local network (B). 
 
-# Long terme
+# Long term
+
+* Finalize client (F).
 
 * Error feedback on client (F).
+
+* Implement Delete objects (F).
 
 * Better authentification Client/REST (F).
 
 * Linux client no animations and sidemenu button doesn't work (B).
-
-* Finalize client (F).
 
 * Validate data systematically (F).
 
@@ -51,6 +51,10 @@
 * Protocols (F).
 
 * More Tests, aim at 80% (F).
+
+* Upgrade to Angular2 / Typescript
+
+* Alternative version in React-native / Redux / Flow
 
 # Student Projects
 
