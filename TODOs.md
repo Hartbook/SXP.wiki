@@ -109,3 +109,6 @@
 * Resiliency
 
 * Security
+
+## Implement resilience
+see old project
