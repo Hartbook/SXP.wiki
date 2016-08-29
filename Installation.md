@@ -56,6 +56,8 @@ Use macport instead of apt-get. Slight modifications:
     electron-packager . SXP --platform=darwin --arch=x64 --version=1.2.3
     ...
     cd src/main/javascript/client/SXP-darwin-x64 
+    ...
+    ./SXP.app
 
 # Install Windows
 
