@@ -40,7 +40,7 @@
 
 * Linux client no animations and sidemenu button doesn't work (B).
 
-* Validate data systematically (F).
+* Validate data systematically (F). Show violations at the level of GUI. 
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
 
