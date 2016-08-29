@@ -39,7 +39,7 @@ See for instance [this](http://www.w3schools.com/bootstrap/bootstrap_tabs_pills.
 
 ### AngularJS
 
-AngularJS makes it easy to have an HTML view which is made dynamical according to a JS Model and Controller. In particular, it lets you easily
+AngularJS makes it easy to have an HTML View, which is the View of a Model and a Controller written in JS. In particular, it lets you easily
 * Bind contents from the View, with variable of the Model, i.e. changing one changes the other
 * Change part of the view according to states of the Controller. 
 
@@ -69,7 +69,7 @@ Then, different js modules may contain different pieces of the Controller and Vi
                     templateUrl: 'home.html', //appeareance
                     controller: ...//controller function
 
-The variables of the model can be accessed with `$scope.app.title` within js code, and with ̀`{{app.title}}` within html code. The state of the model can be changed with `$state.go('home')` within js code, with `<a href ui-sref='home'>...<\a>` within html code, or by accessing the corresponding route url. 
+The variables of the model can be accessed with `$scope.app.title` within js code, and with ̀`{{app.title}}` (1-way) or `ng-model=...` (2-way) within html code. The state of the model can be changed with `$state.go('home')` within js code, with `<a href ui-sref='home'>...<\a>` within html code, or by accessing the corresponding route url. 
 
 AngularJS also provides ways to conveniently access resources from the backend:
 
