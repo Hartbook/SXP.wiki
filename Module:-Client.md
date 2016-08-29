@@ -14,18 +14,16 @@ To understand the code:
 
 An alternative to electron to run the GUI, is to directly use chrome and its DevTools:
 
-    google-chrome --disable-web-security --user-data-dir index.html
+    google-chrome --disable-web-security --user-data-dir html/index.html
     Crtl-Shift-I
 
 You get much more debugging information. It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to keeping an open atom.io or eclipse pane. 
 
 ## Folders
 
-* `client` : main html pieces, electron configuration files
-* `client/partials` : small html pieces
+* `html` : our html pieces
 * `client/modules`: our js code
-* `client/modules/services`: our libraries
-* `client/js`: standard libraries
+* `client/libs`: standard libraries
 * `client/css`, `client/fonts`.
 
 ## Technologies used
