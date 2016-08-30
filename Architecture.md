@@ -1,8 +1,8 @@
 
 ## Folders & files
 
-* `src/main/java` : the interesting stuff!
-* `src/main/javascript/client` : the interesting stuff!
+* `src/main/java` : the backend
+* `src/main/javascript` : the frontend
 * `src/main/ressources` : Common ressource files for project (configuration, images...)
 * `src/tests/` : The test files, typically JUnit, mirroring the project tree
 * `build` : Compiled version.
