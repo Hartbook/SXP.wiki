@@ -27,7 +27,7 @@
 
 ## Install GUI
 
-    cd src/main/javascript/
+    cd src/main/js/
     electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
 
 ## Install Backend
@@ -37,7 +37,7 @@
 
 ## Launch GUI
 
-    cd src/main/javascript/SXP-linux-x64  
+    cd src/main/js/SXP-linux-x64  
     ./SXP
 
 ## Launch Backend
@@ -55,7 +55,7 @@ Use macport instead of apt-get. Slight modifications:
     ...
     electron-packager . SXP --platform=darwin --arch=x64 --version=1.2.3
     ...
-    cd src/main/javascript/SXP-darwin-x64 
+    cd src/main/js/SXP-darwin-x64 
     ...
     ./SXP.app
 
