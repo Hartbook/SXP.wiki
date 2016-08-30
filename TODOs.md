@@ -8,7 +8,7 @@
 
 * Strictly enforce Façade (F).
 
-* Move crypto stuff from Controller to ControllerManagerDecorator (F).
+* Move crypto stuff from Controller to CryptManagerDecorator (F).
 
 * Get multi-machine working on local network (B). 
 
