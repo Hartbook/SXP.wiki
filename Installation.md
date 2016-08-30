@@ -61,7 +61,15 @@ Use macport instead of apt-get. Slight modifications:
 
 # Install Windows
 
-TODO
+Download and install latest Github git client.
+Download and install latest JDK. This should update the classpath automatically.
+Download and install latest Gradle. 
+
+Download and install latest NodeJS. It includes npm. 
+
+    npm install electron-packager -g
+    cd src/main/js/
+    electron-packager . SXP --platform=windows --arch=x64 --version=1.2.3
 
 # Setting up Eclipse
 
