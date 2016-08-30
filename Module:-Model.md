@@ -14,13 +14,21 @@ The **model** module describes all the data types, the different formats that th
 
 ## **api**
 
+Usually data types are provided as interfaces in the module's api, but here this is not the case: they are all in **entity**. 
+
+Managers deal with storing/retrieving entities. They can be synchronous for dealing with storing/retrieving entities in the local database only. Usually this should be avoided! Or asynchronous for dealing with storing/retrieving entities on the network. The asynchronous ones can be decorated to pile up different things to do upon storing/retrieving entities, see [[Architecture]]. 
+
+Validators check that the entities are well-formed.  
+
 ## **factory**
 
-# More
+ManagerFactory combines the different managers available to create a fully decorated manager that not only stores/retrieve entities locally, but also saves them and searches for them across the network. These further behaviours are provided as ManagerDecorator by **controller/managers**.
+
+SyncManagerFactory provide undecorated, synchronous managers for dealing with storing/retrieving entities in the local database only. Usually this should be avoided!
 
 ## **entity**
 
-The subpackage **entity** which describes the data types of the application, together with annotations on each attributes to specify:
+Describes the data types of the application, together with annotations on each attributes to specify:
 * the expected formats (e.g. @NotNull)
 * whether this must be serialized, via JPA, when placed in the database (e.g. @Lob)
 * how to wrap it in JSON forma, via JsonTool, when the controller needs it  (e.g. @JsonFormat/@JsonDeserialize)
@@ -56,10 +64,11 @@ Here is an example illustrating this
 Checking the formats is done by the EntityValidator class.
 
 
+# More
 
-## **manager (synchronous)**
+## **syncManager**
 
-The subpackage **persistence** provides the basic manager that deals with saving/modifying/searching for objects in the database. This basic manager is synchronous: modifying the database takes immediate effect, searching the database leads to immediate results. However, you have to take into account two things:
+Provides the basic manager that deals with saving/modifying/searching for objects in the database. This basic manager is synchronous: modifying the database takes immediate effect, searching the database leads to immediate results. However, you have to take into account two things:
 * in order to modify a database, you need to take the lock upon it, so that no one else enters, and then release it when you are finished;
 * often you have a java object living in the RAM, which is also saved in the database. Instead of modify the database every time whenever you modify the java object in the RAM, it would be nice if this could happen automatically.  
 
@@ -75,9 +84,9 @@ Thus, here is the interface of a SyncManager:
 
 Next this basic manager is wrapped up to become asynchronous.
 
-## **managerDecorator (asynchronous)** 
+## **manager (asynchronous)** 
 
-At the level of the controller, the manager needs to be asynchronous: writing is but sending on a network, searching may eventually produce a result, but we will be notified when this happens. 
+At the level of the controller, the manager needs to be asynchronous: writing is but sending on a network, searching may eventually produce a result, but we will be notified when this happens. They can be piled up according to the Decorator Design Pattern, see [[Architecture]]. 
 
 However, you have to take into account two things:
 * If a database is in the loop, you may need to take the lock upon it, and then release it when you are finished;
