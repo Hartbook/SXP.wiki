@@ -14,10 +14,10 @@ The **network** module is used by `controller.manager.NetworkManagerDecorator` i
 
 ## Subpackages
 
-* **api**:
-    * **api.annotation**:
-* **factories**:
-* **impl**:
+* **api**: interfaces for the different network elements.
+    * **api.annotation**: interfaces for the annotaions that are include in the elements.
+* **factories**: create the peer. A peer is a node with services and an application.
+* **impl**: contains the concrete implementations of the interfaces.
     * **impl.avertisement**:
     * **impl.jxta**:
     * **impl.messages**:
