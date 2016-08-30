@@ -2,11 +2,12 @@
 ## Folders & files
 
 * `src/main/java` : the backend
-* `src/main/javascript` : the frontend
+* `src/main/js` : the frontend
 * `src/main/ressources` : Common ressource files for project (configuration, images...)
 * `src/tests/` : The test files, typically JUnit, mirroring the project tree
-* `build` : Compiled version.
 * `libs` : Java libraries not retrieved by Gradle
+* `build` : Compiled backend.
+* `src/main/js/SXP-XXX` : Compiled frontend.
 
 More:
 
