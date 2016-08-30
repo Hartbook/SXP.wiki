@@ -66,7 +66,7 @@ Here is an example illustrating this
 
 ## **validator**
 
-Checking the formats of the entities is done by the validators. This just wraps up javax validation, which interprets the above-described annotations and computes violations.
+Checking the formats of the entities is done by the validators. This really just wraps up javax validation, which interprets the above-described annotations and computes violations.
 
 ## **syncManager**
 
@@ -84,7 +84,7 @@ Thus, here is the interface of a SyncManager:
 * _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
 * _refresh():_ (TO BE DONE) for periodic maintenance.
 
-Next this basic manager is wrapped up to become asynchronous.
+The way this is implemented, this is really just a wrapping up of JPA.
 
 ## **manager (asynchronous)** 
 
