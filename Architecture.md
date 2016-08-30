@@ -3,12 +3,12 @@
 
 * `src/main/java` : the interesting stuff!
 * `src/main/javascript/client` : the interesting stuff!
-* `src/main/ressources` : ???
-* `src/tests/` : ???
+* `src/main/ressources` : Common ressource files for project (configuration, images...)
+* `src/tests/` : The test files, typically JUnit, mirroring the project tree
 * `build` : Compiled version.
-* `bin` : Compiled version ???.
 * `libs` : Java libraries not retrieved by Gradle
 
+More:
 
 * `.db-XXX` : The database. There maybe several when running multi-user single-machine [[Tests]]. 
 * `.peer-XXX` : Temporary, generated at run-time, stores information about a peer.
