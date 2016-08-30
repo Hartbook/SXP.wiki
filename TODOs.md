@@ -24,8 +24,6 @@
 
 * Move sigmatest.java into test/java/protocols/impl/sigma (B).
 
-* By default, have same the port for client and server (F).
-
 * Get multi-machine working on local network (B). 
 
 # Long term
