@@ -19,7 +19,7 @@ An alternative to electron to run the GUI, is to directly use chrome and its Dev
 
 You get much more debugging information. It may even be used to [edit](https://developers.google.com/web/tools/setup/setup-workflow), as an alternative to keeping an open atom.io or eclipse pane. 
 
-## Folders
+## Subpackages
 
 * `html` : our html pieces
 * `client/modules`: our js code
