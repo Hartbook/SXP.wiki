@@ -8,11 +8,11 @@
 
 * Strictly enforce Façade (F).
 
-* Move crypto stuff from Controller to CryptManagerDecorator (F).
-
 * Get multi-machine working on local network (B). 
 
 # Long term
+
+* Move crypto stuff from Controller to CryptManagerDecorator (F).
 
 * Finalize client (F).
 
