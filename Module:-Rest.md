@@ -18,4 +18,4 @@ Currently, the **rest** module uses **Jetty** as a rest server implementation an
 
 # More
 
-[http://www.eclipse.org/jetty/]
+http://www.eclipse.org/jetty/
