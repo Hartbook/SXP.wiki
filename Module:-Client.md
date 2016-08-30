@@ -22,9 +22,9 @@ You get much more debugging information. It may even be used to [edit](https://d
 ## Subpackages
 
 * **html** : our html pieces
-* **client/modules** : our js code
-* **client/libs**: standard libraries
-* **client/css**, **client/fonts**.
+* **modules** : our js code
+* **libs**: standard libraries
+* **css**, **client/fonts**.
 
 ## Technologies used
 
