@@ -2,7 +2,7 @@
 ## Folders
 
 
-* `Db-XXX` : The database. There maybe several when running multi-user single-machine [Tests]. 
+* `Db-XXX` : The database. There maybe several when running multi-user single-machine [[Tests]]. 
 * `.peer-XXX` : Temporary, generated at run-time, stores information about a peer.
 
 
