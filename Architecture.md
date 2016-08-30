@@ -24,6 +24,8 @@ Each module (except for the JS client) is a package containing several subpackag
 
 _The module services must only ever be accessed via its api and factory. This is the façade Design Pattern, which must be respected at all times._
 
+![](https://docs.google.com/drawings/d/19iTlHl9PU_OUY7Xi8cYxw4N2F6s88nSwealB2jwIXAA/pub?w=958&h=196)
+
 ### Factory Design Pattern
 
 It is often the case that a module X needs to instantiate a class C from a module Y.
