@@ -10,10 +10,6 @@
 
 * Move crypto stuff from Controller to ControllerManagerDecorator (F).
 
-* Move resiliency stuff from Controller to ResilienceManagerDecorator (F).
-
-* Move sigmatest.java into test/java/protocols/impl/sigma (B).
-
 * Get multi-machine working on local network (B). 
 
 # Long term
