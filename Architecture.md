@@ -10,9 +10,9 @@
 
 More:
 
-* `.db-XXX` : The database. There maybe several when running multi-user single-machine [[Tests]]. 
+* `.db-XXX` : Temporary, generated at run-time. The database., several when testing multi-user single-machine. 
 * `.peer-XXX` : Temporary, generated at run-time, stores information about a peer.
-* .project: Your own eclipse files
+* `.project`: Your own eclipse files
 * `.git` : Your own local git repo.
 * `.gitignore` : So git ingnore certain files.
 * `Gradle` : A distribution of Gradle, the builder
