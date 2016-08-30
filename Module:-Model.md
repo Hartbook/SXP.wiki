@@ -114,5 +114,5 @@ Here is basic use case
         em.end()
     }
 
-
+Here, we do not actually provide any such manager. We just provide a wrapper, that converts a SyncManager into a Manager. 
 
