@@ -3,9 +3,14 @@
 
 The **model** module describes all the data types, the different formats that they may need to take, whether they should be signed or not, etc. It also provides the database that records them. It provides the basic manager that deals with saving/modifying/searching for objects in the database.
 
-## **subpackages**
+## Subpackages
 
-* **api**
+* `api` : 
+* `factory` : 
+* `entity` : 
+* `entityValidation` : 
+* `manager` :
+* `managerDecorator` :
 
 ## **api**
 
