@@ -8,7 +8,7 @@ The **model** module describes all the data types, the different formats that th
 * **api** : Interfaces for managers and entity validation
 * **factory** : Creates the managers
 * **entity** : The beans carrying data across the whole application.
-* **entityValidation** : For validating the content of an entity.
+* **validator** : For validating the content of an entity.
 * **syncManager** : For storing/retrieving entities locally.
 * **Manager** : For storing/retrieving entities asynchronously, when we go distributed. 
 
@@ -61,8 +61,7 @@ Here is an example illustrating this
     }
 
 
-Checking the formats is done by the EntityValidator class.
-
+Checking the formats is done by the validators.
 
 # More
 
