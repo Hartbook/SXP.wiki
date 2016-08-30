@@ -84,7 +84,7 @@ Thus, here is the interface of a SyncManager:
 * _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
 * _refresh():_ (TO BE DONE) for periodic maintenance.
 
-The way this is implemented, this is really just a wrapping up of JPA.
+The way this is implemented, this is really just a wrapping up of JPA, the javax persistence api, standard for dealing with databases.
 
 ## **manager (asynchronous)** 
 
