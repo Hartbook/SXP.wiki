@@ -78,8 +78,8 @@ Thus, here is the interface of a SyncManager:
 * _persist(e):_ add an entity _e_ to the watch list and attempt to save it from the RAM to the database. This should be done between _begin()_ and _end()_.
 * _e=find...(...):_ search for an entity in the database, load it in the RAM, add it to the watch list. This should be done between _begin()_ and _end()_.
 * _end():_ release the lock and return the list of entities that have been successfully changed (no rollback) in the database. 
-* _watchlist():_ return the list of entities that are being watched. 
-* _refresh():_ for periodic maintenance.
+* _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
+* _refresh():_ (TO BE DONE) for periodic maintenance.
 
 Next this basic manager is wrapped up to become asynchronous.
 
@@ -97,9 +97,9 @@ Thus, here is the interface of a Manager:
 * _begin():_ take the lock
 * _persist(e):_ add an entity _e_ to the watch list and save it. This should be done between _begin()_ and _end()_.
 * _e=find...(..., l):_ search for an entity. If successful, Listener will be notified and object added to watchlist. This should be done between _begin()_ and _end()_.
-* _end():_ release the lock and return the list of entities concerned by the changes. 
-* _watchlist():_ return the list of entities that are being watched. 
-* _refresh():_ for periodic maintenance.
+* _end():_ release the lock and (TO BE DONE) return the list of entities concerned by the changes. 
+* _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
+* _refresh():_ (TO BE DONE) for periodic maintenance.
 
 Here is basic use case
 
