@@ -75,7 +75,7 @@ Thus, here is the interface of a SyncManager:
 
 Next this basic manager is wrapped up to become asynchronous.
 
-## **manager (asynchronous)** 
+## **managerDecorator (asynchronous)** 
 
 At the level of the controller, the manager needs to be asynchronous: writing is but sending on a network, searching may eventually produce a result, but we will be notified when this happens. 
 
