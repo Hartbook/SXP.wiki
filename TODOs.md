@@ -6,17 +6,7 @@
 
 * Complete Wiki per module (F).
 
-* Move managers into controller except basic manager (F).
-
-* Refactor controller names according to Wiki (F).
-
 * Strictly enforce Façade (F).
-
-* _end()_ method for manager returns list of modified objects (F).
-
-* _watchlist()_ method for manager returns list of watched objects (F).
-
-* _refresh()_ method for managers. To republish advertisements for instance. (F).
 
 * Move crypto stuff from Controller to ControllerManagerDecorator (F).
 
@@ -49,6 +39,12 @@
 * Messaging (F).
 
 * Protocols (F).
+
+* _end()_ method for manager returns list of modified objects (F).
+
+* _watchlist()_ method for manager returns list of watched objects (F).
+
+* _refresh()_ method for managers. To republish advertisements for instance. (F).
 
 * More Tests, aim at 80% (F).
 
