@@ -5,12 +5,12 @@ The **model** module describes all the data types, the different formats that th
 
 ## Subpackages
 
-* `api` : 
-* `factory` : 
-* `entity` : 
-* `entityValidation` : 
-* `manager` :
-* `managerDecorator` :
+* **api** : 
+* **factory** : 
+* **entity** : 
+* **entityValidation** : 
+* **manager** :
+* **managerDecorator** :
 
 ## **api**
 
