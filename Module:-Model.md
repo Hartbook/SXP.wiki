@@ -61,9 +61,12 @@ Here is an example illustrating this
     }
 
 
-Checking the formats is done by the validators.
 
 # More
+
+## **validator**
+
+Checking the formats of the entities is done by the validators. This just wraps up javax validation, which interprets the above-described annotations and computes violations.
 
 ## **syncManager**
 
