@@ -9,7 +9,8 @@
 * `bin` : Compiled version ???.
 * `libs` : Java libraries not retrieved by Gradle
 
-* `Db-XXX` : The database. There maybe several when running multi-user single-machine [[Tests]]. 
+
+* `.db-XXX` : The database. There maybe several when running multi-user single-machine [[Tests]]. 
 * `.peer-XXX` : Temporary, generated at run-time, stores information about a peer.
 * .project: Your own eclipse files
 * `.git` : Your own local git repo.
