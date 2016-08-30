@@ -12,7 +12,11 @@ It serves to
 
 The **network** module is used by `controller.manager.NetworkManagerDecorator` in order to enforce all communication mechanisms.
 
-## api
+## Subpackages
+
+* **api**:
+* **api.annotation**:
+
 
 
 
