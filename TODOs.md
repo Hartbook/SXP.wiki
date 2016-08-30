@@ -108,5 +108,11 @@
 
 * Security
 
+## Improve Model
+
+* Make sure it is called in the right way, through factories, favaouring Managers over SyncManagers
+
+* Provide _whatchlist(), refresh()_, return value for _end()_
+
 ## Implement resilience
 see old project
