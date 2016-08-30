@@ -14,10 +14,8 @@ Currently, the **rest** module uses **Jetty** as a rest server implementation an
 
 * `rest.impl.JettyRestServer` is the implementation of the `rest.api.RestServer` interface. Its instanciation is done directly by the application. The initialization is done on the **controller** module. A servlet is then associated with each class of this module that contains a `@ServletPath` annotation (i.e. `controller.Items`, `controller.Users` and `controller.Search`). The methods of thoses classes are called by the rest server according to its HTTP verb and path annotation.
 
-* `rest.impl.SimpleAuthentifier` is the implementation of the `rest.api.Authentifier` interface. A restful interface does not save any data between two requests. That is the reason why one needs to instantiate a user authentifier at the application level. The authentification is done by a token defined with the user id and the password.
-
-
-## factory
+* `rest.impl.SimpleAuthentifier` is the implementation of the `rest.api.Authentifier` interface. A restful interface does not save any data between two requests. That is the reason why one needs to instantiate a user authentifier at the application level. The authentification is done by a unique random token associated with the user id and its password.
 
 # More
 
+[http://www.eclipse.org/jetty/]
