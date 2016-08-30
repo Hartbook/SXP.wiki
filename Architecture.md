@@ -11,7 +11,7 @@
 
 More:
 
-* `.db-XXX` : Temporary, generated at run-time. The database., several when testing multi-user single-machine. 
+* `.db-XXX` : Temporary, generated at run-time. The database. Several when testing multi-user single-machine. 
 * `.peer-XXX` : Temporary, generated at run-time, stores information about a peer.
 * `.project`: Your own eclipse files
 * `.git` : Your own local git repo.
