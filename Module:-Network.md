@@ -26,25 +26,6 @@ A **message** is a packet that contain a payload of formatted data. They are use
 
 
 
-## Finding peers
-
-For finding peers, JXTA will send a `PeerAdvertisement` on the local network and wait for answers 
-
-JXTA découvre d'autre peer de manière assez automatique. Il va envoyer des messages en broadcast sur le réseau local et attendre des réponses.
-
-Pour trouver des peers en dehors du LAN, il faut soit :
-
-    Connaître un peer qui est déjà connecté à un réseau de Peers sur internet
-    Ajouter manuellement l'adresse d'un peer.
-
-De manière générale, les logiciels P2P utilisent la méthode du bootstrap : un fichier est disponible sur un serveur connecté à Internet, contenant une liste de Peers fiables pour se connecter au réseau.
-
-Dans notre logiciel, nous avons une interface qui sert pour le réseau et JXTA : NetworkInterface Il nous faut pouvoir distribuer notre adresse ainsi que le port d'écoute, pour que d'autres puissent nous trouver. Pour cela, la méthode NetworkInterface.getBootStrapIp() nous retourne notre adresse IP publique suivit du port d'écoute de JXTA.
-
-Au contraire, si vous connaissez l'adresse de quelqu'un, vous pouvez l'ajouter via NetworkInterface.boot(String adresse). La méthode attend une chaîne de caractères telle que : `tcp://adresse:port'
-
-A savoir qu'il faut configurer son PC ainsi que son routeur si l'on souhaite que quelqu'un ajoute notre adresse. Cela n'est pas nécessaire dans le sens inverse. Si votre PC peut être contacté depuis l'extérieur, il peut devenir un Rendez-vous.
-
 ## Overview
 
 
