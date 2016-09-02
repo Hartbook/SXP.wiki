@@ -58,4 +58,4 @@ The `network.impl.advertisement.ItemAdvertisement` is annotated by the `network.
 
 ### Item searching
 
-When a user is looking for an item, the `controller.Search.ChunkedOutput<String> chunckedSearchByTitle2` method is activated that calls the distant search `controller.managers.NetworkItemManagerDecorator.findAllByAttribute()` method. Thanks to the decorator mechanism instantiated by  `model.factory.ManagerFactory` the local search is also activated by calling the `model.syncManager.AbstractSyncManager.findAllByAttribute()` method.
+When a user is looking for an item, the `controller.Search.ChunkedOutput<String> chunckedSearchByTitle2()` method is activated that calls the distant search `controller.managers.NetworkItemManagerDecorator.findAllByAttribute()` method. Thanks to the decorator mechanism instantiated by  `model.factory.ManagerFactory` the local search is also activated by calling the `model.syncManager.AbstractSyncManager.findAllByAttribute()` method.
