@@ -23,13 +23,13 @@ The `base` folder contains abstract implementations of this api with code common
 ## factory
 
 * `AsymKeyFactory` allows to create keys for the implemented schemes (`<scheme>AsymKeyFactory` contains the code specific to `<scheme>`, such as `ElGamalAsymKeyFactory`).
-* `HasherFactory`
+* `HasherFactory` allows to create hasher for the implemented schemes (`<scheme>Hasher` contains the code specific to `<scheme>`, such as `SHA256Hasher`).
 * `EncrypterFactory`
 * `SignerFactory`
 
 ## implementation
 
 * As it has no logic inside, the implementation of `crypt.api.AsymKey` is located in `model.entity.ElGamalKey`.
-* `SHA256Hasher`
+* `SHA256Hasher` implements SHA256 hash function, using `java.security.MessageDigest`.
 * `ElGamalEncrypter` `SerpentEncrypter`
 * `ElGamalSignature` `ElGamalSigner`
