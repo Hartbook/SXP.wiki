@@ -26,6 +26,8 @@
 
 * Validate data systematically (F). Show violations at the level of GUI. 
 
+* Check signature of retrieved data systematically (F).
+
 * Systematize use of UserManagerInterface instead of EntityManager, and so on (F).
 
 * Latency between two successive searches, since we are still waiting for results from the first (F).
