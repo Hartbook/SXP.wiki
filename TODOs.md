@@ -8,7 +8,7 @@
 
 * Strictly enforce Façade (F).
 
-* Get multi-machine working on local network (B). 
+* Test multi-machine working in TP rooms (B). 
 
 # Long term
 
