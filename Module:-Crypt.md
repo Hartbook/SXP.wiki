@@ -14,13 +14,22 @@ The **crypt** is used by the **controller** in `controller.manager.CryptManagerD
 ## api
 
 * `key.AsymKey` to manage keys and parameters for asymmetric encryption schemes.
+* `hashs.Hasher` `hashs.Hashable`
+* `encryption.Encrypter` `encryption.Encryptable`
+* `signatures.ParamName` `signatures.Signature` `signatures.Signer` `signatures.Signable`
+
+The `base` folder contains abstract implementations of this api with code common to all implementations.
 
 ## factory
 
-* `AsymKeyFactory` allows to create keys for the implemented schemes (`<scheme>AsymKeyFactory` contains the code specific to `<scheme>`).
+* `AsymKeyFactory` allows to create keys for the implemented schemes (`<scheme>AsymKeyFactory` contains the code specific to `<scheme>`, such as `ElGamalAsymKeyFactory`).
+* `HasherFactory`
+* `EncrypterFactory`
+* `SignerFactory`
 
 ## implementation
 
 * As it has no logic inside, the implementation of `crypt.api.AsymKey` is located in `model.entity.ElGamalKey`.
-
-# More
+* `SHA256Hasher`
+* `ElGamalEncrypter` `SerpentEncrypter`
+* `ElGamalSignature` `ElGamalSigner`
