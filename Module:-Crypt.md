@@ -15,16 +15,16 @@ The **crypt** is used by the **controller** in `controller.manager.CryptManagerD
 
 * `key.AsymKey` to manage keys and parameters for asymmetric encryption schemes.
 * `hashs.Hashable` is implemented by objects to be hashed, via the method `getHashableData()` which returns a sequence of bytes that is passed to the hash function. `hashs.Hasher` is an interface to hash sequence of bytes or hashable objects.
-* `encryption.Encrypter` `encryption.Encryptable`
+* `encryption.Encryptable` is implemented by objects that can be encrypted. `encryption.Encrypter` is an interface to encrypt and decrypt encryptable objects.
 * `signatures.ParamName` `signatures.Signature` `signatures.Signer` `signatures.Signable`
 
 The `base` folder contains abstract implementations of this api with code common to all implementations.
 
 ## factory
 
-* `AsymKeyFactory` allows to create keys for the implemented schemes (`<scheme>AsymKeyFactory` contains the code specific to `<scheme>`, such as `ElGamalAsymKeyFactory`).
-* `HasherFactory` allows to create hasher for the implemented schemes (`<scheme>Hasher` contains the code specific to `<scheme>`, such as `SHA256Hasher`).
-* `EncrypterFactory`
+* `AsymKeyFactory` allows to create `AsymKeys` for the implemented schemes (`<scheme>AsymKeyFactory` contains the code specific to `<scheme>`, such as `ElGamalAsymKeyFactory`).
+* `HasherFactory` allows to create `Hasher` for the implemented schemes (`<scheme>Hasher` contains the code specific to `<scheme>`, such as `SHA256Hasher`).
+* `EncrypterFactory` allows to create `Encrypter` for the implemented schemes (`<scheme>Encrypter` contains the code specific to `<scheme>`, such as `ElGamalEncrytper`).
 * `SignerFactory`
 
 ## implementation
