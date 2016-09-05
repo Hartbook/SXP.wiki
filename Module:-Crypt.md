@@ -31,5 +31,5 @@ The `base` folder contains abstract implementations of this api with code common
 
 * As it has no logic inside, the implementation of `crypt.api.AsymKey` is located in `model.entity.ElGamalKey`.
 * `SHA256Hasher` implements SHA256 hash function, using `java.security.MessageDigest`.
-* `ElGamalEncrypter` `SerpentEncrypter`
+* `ElGamalEncrypter` implements El Gamal encryption scheme, using `org.bouncycastle.crypto.engines.ElGamalEngine`. `SerpentEncrypter` implements Serpent encryption scheme, using `Serpent.Serpent_BitSlice`.
 * `ElGamalSignature` `ElGamalSigner`
