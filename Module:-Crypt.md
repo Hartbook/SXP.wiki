@@ -14,7 +14,7 @@ The **crypt** is used by the **controller** in `controller.manager.CryptManagerD
 ## api
 
 * `key.AsymKey` to manage keys and parameters for asymmetric encryption schemes.
-* `hashs.Hasher` `hashs.Hashable`
+* `hashs.Hasher` `hashs.Hashable` is implemented by objects to be hashed, via the method `getHashableData()` which returns a sequence of bytes that is passed to the hash function.
 * `encryption.Encrypter` `encryption.Encryptable`
 * `signatures.ParamName` `signatures.Signature` `signatures.Signer` `signatures.Signable`
 
