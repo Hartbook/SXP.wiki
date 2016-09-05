@@ -15,7 +15,7 @@ The **crypt** is used by the **controller** in `controller.manager.CryptManagerD
 
 * `key.AsymKey` to manage keys and parameters for asymmetric encryption schemes.
 * `hashs.Hashable` is implemented by objects to be hashed, via the method `getHashableData()` which returns a sequence of bytes that is passed to the hash function. `hashs.Hasher` is an interface to hash sequence of bytes or hashable objects.
-* `encryption.Encryptable` is implemented by objects that can be encrypted. `encryption.Encrypter` is an interface to encrypt and decrypt encryptable objects.
+* `encryption.Encryptable` is implemented by objects that can be encrypted. `encryption.Encrypter` is an interface to encrypt and decrypt encryptable objects. Encryption is done "in place", therefore an encryptable object can either be encrypted or non-encrypted.
 * `signatures.ParamName` `signatures.Signature` `signatures.Signer` `signatures.Signable`
 
 The `base` folder contains abstract implementations of this api with code common to all implementations.
