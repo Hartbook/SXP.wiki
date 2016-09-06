@@ -112,3 +112,17 @@ Implements them. Just add an ElGamalSignature property to your Exemple class.
 		    return signature;
 	    }
 
+Our class is ready to be signed : 
+
+        //Bob will sign the object with his private key.
+		ElGamalKey bob = AsymKeyFactory.createElGamalAsymKey(false);
+		Exemple myExemple = new Exemple();
+		myExemple.setProperty1("hello");
+		myExemple.setProperty2("world");
+		
+		//we create a signare that sign with an ElGamalSignature, with ElGamalKey
+		Signer<ElGamalSignature, ElGamalKey> signer = SignerFactory.createElGamalSigner();
+		signer.setKey(bob);
+		signer.sign(myExemple);
+		//now myExemple is signed by bob
+
