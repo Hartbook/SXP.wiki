@@ -120,7 +120,8 @@ Here, we do not actually provide any such manager. We just provide a wrapper, th
 You can edit the model to add properties(for exemple). You had to use JPA annotations : 
 [Wikipedia : JPA](https://fr.wikipedia.org/wiki/Java_Persistence_API)
 
-Each time you edit the model, you have to delete the database (.db-XXXX folders).
+Each time you edit the model, you have to delete the database (.db-XXXX folders) to avoid some conflicts.
+JPA will create the database again from scratch.
 
 If the entity need to be an entire Database Table (like User and Item) add the class to src/main/ressources/META-INF/persistance.xml
 
