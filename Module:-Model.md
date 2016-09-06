@@ -127,4 +127,5 @@ If the entity need to be an entire Database Table (like User and Item) add the c
     <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
         <class>model.entity.Item</class>
         <class>model.entity.User</class>
+        <class>model.entity.YourClass</class>
 
