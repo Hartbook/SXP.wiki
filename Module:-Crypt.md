@@ -34,9 +34,8 @@ The `base` folder contains abstract implementations of this api with code common
 * As it has no logic inside, the implementation of `crypt.api.AsymKey` is located in `model.entity.ElGamalKey`.
 * `SHA256Hasher` implements SHA256 hash function, using `java.security.MessageDigest`.
 * `ElGamalEncrypter` implements El Gamal encryption scheme, using `org.bouncycastle.crypto.engines.ElGamalEngine`. `SerpentEncrypter` implements Serpent encryption scheme, using `Serpent.Serpent_BitSlice`.
-* `ElGamalSignEntity` (in `model.entity`) is an El Gamal signature (a data). `ElGamalSigner` implements El Gamal signature scheme, using `crypt.impl.hashs.SHA256Hasher` (as it is in the same package as the hasher, it does not need to use the `HasherFactory`). `BaseSignature` is obsolete (a tentative to harmonize different signature types).
+* `ElGamalSignEntity` (in `model.entity`) is an El Gamal signature (a data). `ElGamalSigner` implements El Gamal signature scheme, using `crypt.impl.hashs.SHA256Hasher` (as it is in the same package as the hasher, it does not need to use the `HasherFactory`), it returns an `ElGamalSignEntity`. `BaseSignature` and `ElGamalSignaure` are obsolete (a tentative to harmonize different signature types).
 
-TODO: `ElGamalSignaure` ???
 TODO: How/where are stored signatures ???
 
 ## Use of **crypt** by **controller**
