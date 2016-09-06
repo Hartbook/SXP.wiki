@@ -36,8 +36,6 @@ The `base` folder contains abstract implementations of this api with code common
 * `ElGamalEncrypter` implements El Gamal encryption scheme, using `org.bouncycastle.crypto.engines.ElGamalEngine`. `SerpentEncrypter` implements Serpent encryption scheme, using `Serpent.Serpent_BitSlice`.
 * `ElGamalSignEntity` (in `model.entity`) is an El Gamal signature (a data). `ElGamalSigner` implements El Gamal signature scheme, using `crypt.impl.hashs.SHA256Hasher` (as it is in the same package as the hasher, it does not need to use the `HasherFactory`), it returns an `ElGamalSignEntity`. `BaseSignature` and `ElGamalSignaure` are obsolete (a tentative to harmonize different signature types).
 
-TODO: How/where are stored signatures ???
-
 ## Use of **crypt** by **controller**
 
 In this exemple we will create a simple entity that we want to sign
