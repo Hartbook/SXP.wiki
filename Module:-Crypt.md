@@ -49,7 +49,7 @@ TODO: How/where are stored signatures ???
 
 ## Use of **crypt** by **controller**
 
-In this exemple we will create a simple entity that we will sign and encrypt.
+In this exemple we will create a simple entity that we want to sign
 
 Let create a very simple entity : 
 
