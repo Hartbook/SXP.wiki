@@ -82,7 +82,7 @@ Thus, here is the interface of a SyncManager:
 * _e=find...(...):_ search for an entity in the database, load it in the RAM, add it to the watch list. This should be done between _begin()_ and _end()_.
 * _end():_ release the lock and return the list of entities that have been successfully changed (no rollback) in the database. 
 * _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
-* _refresh():_ (TO BE DONE) for periodic maintenance.
+* _refresh():_ (TO BE DONE) regularly called, use it for periodic maintenance tasks.
 
 The way this is implemented, this is really just a wrapping up of JPA, the javax persistence api, standard for dealing with databases.
 
