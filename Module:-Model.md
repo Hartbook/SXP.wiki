@@ -102,7 +102,7 @@ Thus, here is the interface of a Manager:
 * _e=find...(..., l):_ search for an entity. If successful, Listener will be notified and object added to watchlist. This should be done between _begin()_ and _end()_.
 * _end():_ release the lock and (TO BE DONE) return the list of entities concerned by the changes. 
 * _watchlist():_ (TO BE DONE) return the list of entities that are being watched. 
-* _refresh():_ (TO BE DONE) for periodic maintenance.
+* _refresh():_ (TO BE DONE) regularly called, use it for periodic maintenance tasks.
 
 Here is basic use case
 
