@@ -53,7 +53,7 @@ In this exemple we will create a simple entity that we will sign and encrypt.
 
 Let create a very simple entity : 
 
-`public class Exemple {
+    public class Exemple {
 	private String property1;
 	private String property2;
 	
@@ -69,6 +69,5 @@ Let create a very simple entity :
 	public void setProperty2(String property2) {
 		this.property2 = property2;
 	}
-}
-`
+    }
 
