@@ -11,4 +11,4 @@ With SXP users can publish what they have to offer, and find what meets their de
 ## implementation
 
 * `contract.ElGamalContract` El Gamal based contracts.
-* `sigma` implements sigma protocols. The main logic is located in `sigma.Sender` and `sigma.Receiver`.
+* `sigma` implements sigma protocols. The main parts of the sigma protocol are located in `sigma.Sender` and `sigma.Receiver`.
