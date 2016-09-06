@@ -94,3 +94,21 @@ Implementing this interface add 3 methods :
 		    return null;
 	    }
 
+Implements them. Just add an ElGamalSignature property to your Exemple class.
+
+       @Override
+	    public byte[] getHashableData() {
+		    //The hashable data are just a concatenation of all attributes.
+		    return new String(property1 + property2).getBytes();
+	    }
+	
+	    @Override
+	    public void setSign(ElGamalSignature s) {
+		    this.signature = s;
+	    }
+	
+	    @Override
+	    public ElGamalSignature getSign() {
+		    return signature;
+	    }
+
