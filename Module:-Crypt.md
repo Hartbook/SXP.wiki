@@ -77,7 +77,8 @@ The generic type must be a signature type, like ElGamalSignature
     public class Exemple implements Signable<ElGamalSignature>{
 
 Implementing this interface add 3 methods : 
-    @Override
+
+        @Override
 	public byte[] getHashableData() {
 		// TODO Auto-generated method stub
 		return null;
