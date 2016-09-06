@@ -18,11 +18,7 @@ The **crypt** is used by the **controller** in `controller.manager.CryptManagerD
 * `key.AsymKey` to manage keys and parameters for asymmetric encryption schemes.
 * `hashs.Hashable` is implemented by objects to be hashed, via the method `getHashableData()` which returns a sequence of bytes that is passed to the hash function. `hashs.Hasher` is an interface to hash sequence of bytes or hashable objects.
 * `encryption.Encryptable` is implemented by objects that can be encrypted. `encryption.Encrypter` is an interface to encrypt and decrypt encryptable objects. Encryption is done "in place", therefore an encryptable object can either be clear or encrypted.
-* `signatures.Signable` is implemented by objects that can be signed. `signatures.Signer` is an interface to sign objects and verify signatures. 
-
-
-TODO: `signatures.ParamName` ???
-TODO: `signatures.Signature` ???
+* `signatures.Signable` is implemented by objects that can be signed. `signatures.Signer` is an interface to sign objects and verify signatures. `signatures.ParamName` and `signatures.Signature` are obsolete (a tentative to harmonize different signature types).
 
 The `base` folder contains abstract implementations of this api with code common to all implementations.
 
@@ -38,13 +34,9 @@ The `base` folder contains abstract implementations of this api with code common
 * As it has no logic inside, the implementation of `crypt.api.AsymKey` is located in `model.entity.ElGamalKey`.
 * `SHA256Hasher` implements SHA256 hash function, using `java.security.MessageDigest`.
 * `ElGamalEncrypter` implements El Gamal encryption scheme, using `org.bouncycastle.crypto.engines.ElGamalEngine`. `SerpentEncrypter` implements Serpent encryption scheme, using `Serpent.Serpent_BitSlice`.
-* `ElGamalSigner` implements El Gamal signature scheme, using `crypt.impl.hashs.SHA256Hasher`.
+* `ElGamalSignEntity` (in `model.entity`) is an El Gamal signature (a data). `ElGamalSigner` implements El Gamal signature scheme, using `crypt.impl.hashs.SHA256Hasher` (as it is in the same package as the hasher, it does not need to use the `HasherFactory`). `BaseSignature` is obsolete (a tentative to harmonize different signature types).
 
 TODO: `ElGamalSignaure` ???
-TODO: `ElGamalSignEntity` (in `model.entity`) ???
-TODO: Why do `ElGamalSigner` does not make use of `HasherFactory` ???
-TODO: Why do `ElGamalSignature` does not extend `BaseSignature` ???
-TODO: `ElGamalSignEntity` (in `model.entity`) extends `BaseSignature` but is never used ???
 TODO: How/where are stored signatures ???
 
 ## Use of **crypt** by **controller**
