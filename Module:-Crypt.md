@@ -79,18 +79,18 @@ The generic type must be a signature type, like ElGamalSignature
 Implementing this interface add 3 methods : 
 
         @Override
-	public byte[] getHashableData() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-	@Override
-	public void setSign(ElGamalSignature s) {
-		// TODO Auto-generated method stub
+	    public byte[] getHashableData() {
+		    // TODO Auto-generated method stub
+		    return null;
+	    }
+	    @Override
+	    public void setSign(ElGamalSignature s) {
+		    // TODO Auto-generated method stub
 		
-	}
-	@Override
-	public ElGamalSignature getSign() {
-		// TODO Auto-generated method stub
-		return null;
-	}
+	    }
+	    @Override
+	    public ElGamalSignature getSign() {
+		    // TODO Auto-generated method stub
+		    return null;
+	    }
 
