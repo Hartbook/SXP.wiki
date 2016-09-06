@@ -5,7 +5,10 @@ With SXP users can publish what they have to offer, and find what meets their de
 
 ## api
 
-## factory
+* `Contract` allows to create, edit, and sign contracts.
+* `Establisher` and `EstablisherListener` have no implementation yet.
 
-# More
+## implementation
 
+* `contract.ElGamalContract` El Gamal based contracts.
+* `sigma` implements sigma protocols. The main logic is located in `sigma.Sender` and `sigma.Receiver`.
