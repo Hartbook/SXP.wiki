@@ -116,3 +116,17 @@ Here is basic use case
 
 Here, we do not actually provide any such manager. We just provide a wrapper, that converts a SyncManager into a Manager. 
 
+## Editing the model
+You can edit the model to add properties(for exemple). You had to use JPA annotations : 
+[Wikipedia : JPA](https://fr.wikipedia.org/wiki/Java_Persistence_API)
+
+Each time you edit the model, you have to delete the database (.db-XXXX folders).
+
+If the entity need to be an entire Database Table (like User and Item) add the class to src/main/ressources/META-INF/persistance.xml
+
+`
+<provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    <class>model.entity.Item</class>
+    <class>model.entity.User</class>
+
+`
