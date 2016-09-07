@@ -30,6 +30,8 @@
     cd src/main/js/
     electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
 
+(if electron-packager is not available see alternative way of running the GUI below)
+
 ## Install Backend
 
     cd ~/git/SXP  
@@ -39,6 +41,10 @@
 
     cd src/main/js/SXP-linux-x64  
     ./SXP
+
+Alternative way
+
+    google-chrome --disable-web-security --user-data-dir html/index.html
 
 ## Launch Backend
 
