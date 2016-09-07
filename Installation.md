@@ -44,6 +44,7 @@
 
 Alternative way
 
+    cd src/main/js/
     google-chrome --disable-web-security --user-data-dir html/index.html
 
 ## Launch Backend
