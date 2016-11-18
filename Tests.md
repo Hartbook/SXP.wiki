@@ -7,6 +7,9 @@ However, they can also be launched with
     gradle test  
     firefox build/reports/tests/index.html  
 
+After the tests are done, Gradle calls the tool JaCoCo which will build a precise report about how thoroughly the code was covered. This report is available at : 
+
+    build/reports/jacoco/test/html/index.html
 
 ## Launching the tests of one module
 
