@@ -43,7 +43,9 @@ Tests files contents follow the JUnit convention.
     	}
     }
 
+## Details
 
+Every test of src/test/java is a unit test, except src/test/java/controller/* which is a system test. This test emulate the use of a client by directly sending http requests to the Server (using Curl).
 
 
 
