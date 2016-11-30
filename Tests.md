@@ -11,12 +11,15 @@ After the tests are done, Gradle calls the tool JaCoCo which will build a precis
 
     build/reports/jacoco/test/html/index.html
 
-## Launching the tests of one module
+## Launching tests
 
 For instance, in order to launch the tests of the crypt module only
 
     gradle test --tests crypt*
 
+For instance, in order to launch only the test ItemValidatorTest.java
+
+    gradle -Dtest.single=ItemValidatorTest test
   
 ## Conventions for test files
 
