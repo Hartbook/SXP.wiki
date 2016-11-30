@@ -46,12 +46,22 @@ Tests files contents follow the JUnit convention.
     	}
     }
 
-## Details
+## Test of GUI
 
-Every test of src/test/java is a unit test, except src/test/java/controller/* which is a system test. This test emulate the use of a client by directly sending http requests to the Server (using Curl).
+The Javascript GUI of SXP is tested via the Java library Selenium. It consists of JUnits tests for simplicity.
+Tests are located inside src/test/java/GUI/.
+Selenium require a recent version of Firefox so it is not compatible with every computer.
+The tests are not compatible with our computers at Aix-Marseille University, so we fully commented them ; if your computer runs a recent version of firefox you can uncomment the code.
 
+## Test of Rest Server
 
+Every test of src/test/java is a unit test, except src/test/java/controller/* which is a system test.
+This test emulate the use of a client by directly sending http requests to the Server (using Curl).
+It only has be tested with GNU/Linux, it requires the tool Curl. It may require some minor modifications in order to get this test to work under Windows.
 
+## Issues / TODO
 
-
+At the moment the code coverage is of 81%, the majority of the remaining 9% consists of the Network module.
+We failed to test anything involving JXTA Peers because of an error that is reproduced in the file src/test/java/network/impl/TestBug.java.
+The error seems to appear when we try to start up a new JXTA peer just after the current one was set down. For instance if we create a peer in test#1, shut it down at the end of the test ; we are still unable to start a new peer in test#2.
 
