@@ -20,7 +20,12 @@ For instance, in order to launch the tests of the crypt module only
 For instance, in order to launch only the test ItemValidatorTest.java
 
     gradle -Dtest.single=ItemValidatorTest test
-  
+
+## Continuous Integration
+
+We are using Travis CI for continuous integration.
+Everytime commits are pushed to github, Travis is notified and build the last version of SXP on its servers. It also run all the tests. Results are available for anyone to consult at this address : https://travis-ci.org/Hartbook/SXP.
+
 ## Conventions for test files
 
 Tests files locations follow the gradle convention: e.g. src/test/java/crypt/impl contains the tests for the implementation files of the crypt module.
