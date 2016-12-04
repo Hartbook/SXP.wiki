@@ -57,6 +57,18 @@ The Javascript GUI of SXP is tested via the Java library Selenium. It consists o
 Tests are located inside src/test/java/GUI/.
 Selenium require a recent version of Firefox so it is not compatible with every computer.
 The tests are not compatible with our computers at Aix-Marseille University, so we fully commented them ; if your computer runs a recent version of firefox you can uncomment the code.
+We only ever ran this test on Windows, we're unsure if it is suitable for Linux.
+
+The test verify that the webpage contains every element needed. For instance this part of the test is asserting the presence of a login form : 
+
+        WebElement NameInput=null;
+        WebElement PasswordInput =null;
+        try{
+            NameInput = driver.findElement(By.id("login"));
+            PasswordInput =driver.findElement(By.id("password"));
+        } catch(Exception e){fail("login password not found");}
+
+To add a new test similar to this one we need to find the id of page elements. This can be done in Firefox by toggling the inspector (ctrl + shift + i).
 
 ## Test of Rest Server
 
