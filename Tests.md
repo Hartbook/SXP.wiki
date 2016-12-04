@@ -101,7 +101,7 @@ The function getFieldValue takes a JSON object (as a String) and an identifier (
 
 To craft a new test you can follow these simple steps : 
  - Launch a server (./gradlew run)
- - Launch the GUI inside your Google Chrome browser (see Installation part of this Wiki)
+ - Launch the GUI inside your Google Chrome browser (see [Launch GUI](https://github.com/Hartbook/SXP/wiki/Installation#launch-gui) part of this Wiki)
  - Toggle the Google Chrome's Inspector (ctrl + shift + i), search for network part.
  - Do the action you want to emulate in your test (creating an user for instance)
  - In the network part of the inspector, you'll be able to see the HTTP request the client sent to the server.
